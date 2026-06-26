@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📚 Hub de Leitura - Sistema de Biblioteca para QA
 
 **Sistema educacional completo para aprendizado e prática de Quality Assurance (QA)**
